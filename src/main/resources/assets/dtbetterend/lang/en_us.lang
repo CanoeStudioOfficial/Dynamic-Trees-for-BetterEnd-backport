@@ -1,0 +1,30 @@
+# Species
+species.dtbetterend:dragon_tree.name=Dragon Tree
+species.dtbetterend:lacugrove.name=Lacugrove
+species.dtbetterend:lucernia.name=Lucernia
+species.dtbetterend:pythadendron.name=Pythadendron
+species.dtbetterend:tenanea.name=Tenanea
+
+# Seeds
+item.dtbetterend:dragon_tree_seed.name=Dragon Tree Seed
+item.dtbetterend:lacugrove_seed.name=Lacugrove Seed
+item.dtbetterend:lucernia_seed.name=Lucernia Seed
+item.dtbetterend:pythadendron_seed.name=Pythadendron Seed
+item.dtbetterend:tenanea_seed.name=Tenanea Seed
+
+# Branches
+tile.dtbetterend:dragon_tree_branch.name=Dragon Tree
+tile.dtbetterend:dragon_tree_branchx.name=Dragon Tree
+tile.dtbetterend:dragon_tree_root.name=Dragon Tree Roots
+tile.dtbetterend:lacugrove_branch.name=Lacugrove
+tile.dtbetterend:lacugrove_branchx.name=Lacugrove
+tile.dtbetterend:lacugrove_root.name=Lacugrove Roots
+tile.dtbetterend:lucernia_branch.name=Lucernia
+tile.dtbetterend:lucernia_branchx.name=Lucernia
+tile.dtbetterend:lucernia_root.name=Lucernia Roots
+tile.dtbetterend:pythadendron_branch.name=Pythadendron
+tile.dtbetterend:pythadendron_branchx.name=Pythadendron
+tile.dtbetterend:pythadendron_root.name=Pythadendron Roots
+tile.dtbetterend:tenanea_branch.name=Tenanea
+tile.dtbetterend:tenanea_branchx.name=Tenanea
+tile.dtbetterend:tenanea_root.name=Tenanea Roots

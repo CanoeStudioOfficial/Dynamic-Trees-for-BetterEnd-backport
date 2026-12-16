@@ -1,0 +1,7 @@
+{
+	"parent": "dynamictrees:item/branch",
+	"textures": {
+		"bark": "betterendforge:block/tenanea_log_side",
+		"rings": "dtbetterend:block/tenanea_log_top_thick"
+	}
+}

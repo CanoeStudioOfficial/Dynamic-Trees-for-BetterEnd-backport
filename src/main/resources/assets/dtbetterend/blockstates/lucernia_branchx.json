@@ -1,0 +1,5 @@
+{
+	"variants": {
+		"normal": { "model": "dtbetterend:lucernia_branch#dynamicthick" }
+	}
+}

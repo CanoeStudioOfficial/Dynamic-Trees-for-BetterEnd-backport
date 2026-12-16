@@ -1,0 +1,30 @@
+# Species
+species.dtbetterend:dragon_tree.name=龙树
+species.dtbetterend:lacugrove.name=湖林树
+species.dtbetterend:lucernia.name=荧光树
+species.dtbetterend:pythadendron.name=藤龙树
+species.dtbetterend:tenanea.name=花簇树
+
+# Seeds
+item.dtbetterend:dragon_tree_seed.name=龙树种子
+item.dtbetterend:lacugrove_seed.name=湖林树种子
+item.dtbetterend:lucernia_seed.name=荧光树种子
+item.dtbetterend:pythadendron_seed.name=藤龙树种子
+item.dtbetterend:tenanea_seed.name=花簇树种子
+
+# Branches
+tile.dtbetterend:dragon_tree_branch.name=龙树
+tile.dtbetterend:dragon_tree_branchx.name=龙树
+tile.dtbetterend:dragon_tree_root.name=龙树根
+tile.dtbetterend:lacugrove_branch.name=湖林树
+tile.dtbetterend:lacugrove_branchx.name=湖林树
+tile.dtbetterend:lacugrove_root.name=湖林树根
+tile.dtbetterend:lucernia_branch.name=荧光树
+tile.dtbetterend:lucernia_branchx.name=荧光树
+tile.dtbetterend:lucernia_root.name=荧光树根
+tile.dtbetterend:pythadendron_branch.name=藤龙树
+tile.dtbetterend:pythadendron_branchx.name=藤龙树
+tile.dtbetterend:pythadendron_root.name=藤龙树根
+tile.dtbetterend:tenanea_branch.name=花簇树
+tile.dtbetterend:tenanea_branchx.name=花簇树
+tile.dtbetterend:tenanea_root.name=花簇树根

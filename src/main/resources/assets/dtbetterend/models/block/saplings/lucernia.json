@@ -1,0 +1,8 @@
+{
+	"parent": "dynamictrees:block/sapling",
+	"textures": {
+		"particle": "betterendforge:block/lucernia_leaves_1",
+		"log": "betterendforge:block/lucernia_log_side",
+		"leaves": "betterendforge:block/lucernia_leaves_1"
+	}
+}

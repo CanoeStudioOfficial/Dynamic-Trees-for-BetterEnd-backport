@@ -1,0 +1,7 @@
+{
+	"parent": "dynamictrees:item/branch",
+	"textures": {
+		"bark": "betterendforge:block/dragon_tree_log_side",
+		"rings": "dtbetterend:block/dragon_tree_log_top_thick"
+	}
+}

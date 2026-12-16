@@ -1,0 +1,56 @@
+[
+	{
+		"__comment": "Dragon Trees grow in the Shadow Forest",
+		"select": { "name": "betterendforge:shadow_forest" },
+		"apply": {
+			"species": "dtbetterend:dragon_tree",
+			"chance": 0.92,
+			"forestness": 1.0
+		}
+	},
+	{
+		"__comment": "Lacugroves grow around the Megalake Grove",
+		"select": { "name": "betterendforge:megalake_grove" },
+		"apply": {
+			"species": "dtbetterend:lacugrove",
+			"chance": 0.92,
+			"forestness": 1.0
+		}
+	},
+	{
+		"__comment": "Lucernia grows in the Dry Shrubland",
+		"select": { "name": "betterendforge:dry_shrubland" },
+		"apply": {
+			"species": "dtbetterend:lucernia",
+			"chance": 0.92,
+			"forestness": 1.0
+		}
+	},
+	{
+		"__comment": "Lucernia also grows in the Lantern Woods",
+		"select": { "name": "betterendforge:lantern_woods" },
+		"apply": {
+			"species": "dtbetterend:lucernia",
+			"chance": 0.92,
+			"forestness": 1.0
+		}
+	},
+	{
+		"__comment": "Pythadendron grows in the Chorus Forest",
+		"select": { "name": "betterendforge:chorus_forest" },
+		"apply": {
+			"species": "dtbetterend:pythadendron",
+			"chance": 0.92,
+			"forestness": 1.0
+		}
+	},
+	{
+		"__comment": "Tenanea grows in the Blossoming Spires",
+		"select": { "name": "betterendforge:blossoming_spires" },
+		"apply": {
+			"species": "dtbetterend:tenanea",
+			"chance": 0.92,
+			"forestness": 1.0
+		}
+	}
+]

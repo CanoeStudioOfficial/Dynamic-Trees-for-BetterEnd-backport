@@ -1,0 +1,5 @@
+{
+	"variants": {
+		"normal": { "model": "dtbetterend:tenanea_branch#dynamicthick" }
+	}
+}

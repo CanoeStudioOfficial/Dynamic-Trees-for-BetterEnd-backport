@@ -1,0 +1,7 @@
+{
+	"parent": "dynamictrees:block/smartmodel/branch",
+	"textures": {
+		"bark": "betterendforge:block/lucernia_log_side",
+		"rings": "dtbetterend:block/lucernia_log_top_thick"
+	}
+}
