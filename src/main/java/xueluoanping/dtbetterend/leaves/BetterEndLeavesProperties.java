@@ -73,7 +73,6 @@ public class BetterEndLeavesProperties extends LeavesProperties {
 			return true;
 		}
 
-		Block.EnumBlockRenderType unused;
 		if (hydro > 2) {
 			return true;
 		}

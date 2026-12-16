@@ -20,7 +20,7 @@ import org.apache.logging.log4j.Logger;
 	name = DTBetterEnd.NAME,
 	version = DTBetterEnd.VERSION,
 	acceptedMinecraftVersions = "[1.12,1.13)",
-	dependencies = "required-after:dynamictrees;required-after:betterendforge"
+	dependencies = "required-after:dynamictrees;required-after:retrofuturecore;required-after:betterendforge"
 )
 public class DTBetterEnd {
 
@@ -52,6 +52,7 @@ public class DTBetterEnd {
 		ModGrowthLogic.register();
 		ModLeavesProperties.create();
 		ModTrees.create();
+		com.canoestudio.retrofuturecore.compat.DynamicTrees.biomeData(rl("worldgen/default.json"));
 
 		proxy.preInit(event);
 	}
@@ -80,11 +81,6 @@ public class DTBetterEnd {
 	@SubscribeEvent
 	public void registerItems(RegistryEvent.Register<Item> event) {
 		ModTrees.registerItems(event.getRegistry());
-	}
-
-	@SubscribeEvent
-	public void registerBiomePopulator(com.ferreusveritas.dynamictrees.api.WorldGenRegistry.BiomeDataBasePopulatorRegistryEvent event) {
-		event.register(new com.ferreusveritas.dynamictrees.worldgen.BiomeDataBasePopulatorJson(rl("worldgen/default.json")));
 	}
 
 	public static ResourceLocation rl(String path) {
