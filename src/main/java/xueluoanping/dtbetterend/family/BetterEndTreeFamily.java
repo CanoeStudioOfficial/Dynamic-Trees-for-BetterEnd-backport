@@ -25,6 +25,8 @@ public class BetterEndTreeFamily extends TreeFamily {
 	public BetterEndTreeFamily(String path) {
 		super(DTBetterEnd.rl(path));
 		this.surfaceRoot = new BlockSurfaceRoot(Material.WOOD, DTBetterEnd.MODID + ":" + path + "_root");
+		// 必须把树叶属性关联回所属树家族，否则砍树时 isCompatibleLeaves 判定失败，树叶不会被摧毁也不会加入倒树动画
+		getCommonLeaves().setTree(this);
 	}
 
 	@Override

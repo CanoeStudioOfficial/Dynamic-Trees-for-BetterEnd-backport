@@ -24,18 +24,6 @@ public class ProxyClient extends ProxyCommon {
 				((BlockDynamicLeaves) state.getBlock()).getProperties(state).foliageColorMultiplier(state, world, pos)
 			)
 		);
-		// TEMP DEBUG
-		net.minecraft.client.renderer.BlockModelShapes shapes = com.ferreusveritas.dynamictrees.client.QuadManipulator.getModelManager().getBlockModelShapes();
-		for (BlockDynamicLeaves leaves : LeavesPaging.getLeavesMapForModId(DTBetterEnd.MODID).values()) {
-			for (net.minecraft.block.state.IBlockState state : leaves.getBlockState().getValidStates()) {
-				Object props = leaves.getProperties(state);
-				Object prim = leaves.getProperties(state).getPrimitiveLeaves();
-				DTBetterEnd.LOGGER.info("LEAVES DEBUG state={} props={} prim={} model={} missing={}",
-					state, props, prim,
-					com.ferreusveritas.dynamictrees.client.QuadManipulator.getModelLocation((net.minecraft.block.state.IBlockState) prim),
-					shapes.getModelForState(state) == shapes.getModelManager().getMissingModel());
-			}
-		}
 	}
 
 	@Override
