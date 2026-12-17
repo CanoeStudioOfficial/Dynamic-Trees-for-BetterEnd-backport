@@ -11,4 +11,7 @@ public class ProxyCommon {
 	public void init(FMLInitializationEvent event) {
 	}
 
+	public void registerModels() {
+	}
+
 }
